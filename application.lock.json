@@ -1,12 +1,12 @@
 {
-  "id" : "app-inn-reach-2.1.0-SNAPSHOT.100200000012034",
+  "id" : "app-inn-reach-2.1.0-SNAPSHOT.100200000012103",
   "name" : "app-inn-reach",
-  "version" : "2.1.0-SNAPSHOT.100200000012034",
+  "version" : "2.1.0-SNAPSHOT.100200000012103",
   "description" : "Application for mod-inn-reach project in the folio",
   "modules" : [ {
-    "id" : "mod-inn-reach-4.1.0-SNAPSHOT.2336",
+    "id" : "mod-inn-reach-4.1.0-SNAPSHOT.2349",
     "name" : "mod-inn-reach",
-    "version" : "4.1.0-SNAPSHOT.2336"
+    "version" : "4.1.0-SNAPSHOT.2349"
   }, {
     "id" : "edge-inn-reach-4.1.0-SNAPSHOT.2175",
     "name" : "edge-inn-reach",
@@ -31,7 +31,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-inn-reach-4.1.0-SNAPSHOT.2336",
+    "id" : "mod-inn-reach-4.1.0-SNAPSHOT.2349",
     "name" : "INN Reach API module",
     "requires" : [ {
       "id" : "login",
@@ -974,7 +974,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-inn-reach:4.1.0-SNAPSHOT.2336",
+      "dockerImage" : "folioci/mod-inn-reach:4.1.0-SNAPSHOT.2349",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
